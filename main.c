@@ -1,1 +1,0 @@
-printf("Gallo de mierda")
